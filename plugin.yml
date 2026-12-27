@@ -1,0 +1,17 @@
+name: PvPCore
+version: 1.0.0
+main: de.pvpcore.PvPCore
+api-version: '26.3'
+commands:
+  arena: {permission: pvpcore.admin}
+  kit: {permission: pvpcore.admin}
+  admin: {permission: pvpcore.admin}
+  rank: {permission: pvpcore.admin}
+  setlobby: {permission: pvpcore.admin}
+  duel: {}
+  spec: {}
+  party: {}
+  friend: {aliases: [f, freund]}
+  lobby: {aliases: [leave, l]}
+permissions:
+  pvpcore.admin: {default: op}
